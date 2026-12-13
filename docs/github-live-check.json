@@ -1,0 +1,49 @@
+{
+  "result": {
+    "findings": [
+      {
+        "rule": "PY004",
+        "path": "main.py",
+        "line": 39,
+        "severity": "medium",
+        "title": "Broad exception handling",
+        "recommendation": "Catch specific exceptions and record contextual diagnostics.",
+        "engine": "deterministic",
+        "confidence": "heuristic"
+      },
+      {
+        "rule": "PY004",
+        "path": "main.py",
+        "line": 64,
+        "severity": "medium",
+        "title": "Broad exception handling",
+        "recommendation": "Catch specific exceptions and record contextual diagnostics.",
+        "engine": "deterministic",
+        "confidence": "heuristic"
+      },
+      {
+        "rule": "PY004",
+        "path": "main.py",
+        "line": 97,
+        "severity": "medium",
+        "title": "Broad exception handling",
+        "recommendation": "Catch specific exceptions and record contextual diagnostics.",
+        "engine": "deterministic",
+        "confidence": "heuristic"
+      }
+    ],
+    "counts": {
+      "medium": 3
+    },
+    "files": 1,
+    "lines": 103,
+    "score": 85,
+    "coverage": "Python AST, credential heuristics, JS HTML sinks, requirements pinning; no execution or completeness guarantee",
+    "id": "c4c301c9e49247b6ab1632bfd933717b",
+    "name": "viniciuscribeiro/linux-cli-tool",
+    "created": "2026-12-12T23:34:11.416672-03:00",
+    "duration_ms": 2.953,
+    "import_scope": "First 50 supported safe-path files, maximum 1 MB; public GitHub read-only; incomplete repository coverage"
+  },
+  "status": 200
+}

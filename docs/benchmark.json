@@ -1,0 +1,11 @@
+{
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "runs": 20,
+  "files_per_run": 100,
+  "lines_per_run": 3000,
+  "findings": 1000,
+  "median_ms": 69.98079999993934,
+  "p95_ms": 73.83809999919322,
+  "scope": "In-process AST and regex analysis, excludes API and persistence; synthetic source never executed"
+}

@@ -1,0 +1,13 @@
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:8103:8000"
+    environment:
+      API_KEY: ${API_KEY:-}
+      DATABASE_PATH: /app/data/app.sqlite3
+    volumes:
+      - app_data:/app/data
+    restart: unless-stopped
+volumes:
+  app_data:

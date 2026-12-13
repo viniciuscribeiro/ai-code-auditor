@@ -1,0 +1,10 @@
+
+> portfolio-app@0.1.0 test:e2e
+> playwright test --list
+
+Listing tests:
+  [desktop-chromium] › auditor.spec.ts:3:1 › AST analysis produces a finding, remediation and downloadable report
+  [desktop-chromium] › auditor.spec.ts:31:1 › unsafe input path is rejected rather than analyzed
+  [mobile-chromium] › auditor.spec.ts:3:1 › AST analysis produces a finding, remediation and downloadable report
+  [mobile-chromium] › auditor.spec.ts:31:1 › unsafe input path is rejected rather than analyzed
+Total: 4 tests in 1 file

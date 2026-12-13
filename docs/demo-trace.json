@@ -1,0 +1,29 @@
+[
+  {
+    "title": "Analyze synthetic source without executing it",
+    "facts": {
+      "Files / lines": "1 / 8",
+      "Findings": 3,
+      "Rule counts": "{\"critical\": 1, \"high\": 2}",
+      "Coverage": "Python AST, credential heuristics, JS HTML sinks, requirements pinning; no execution or completeness guarantee"
+    }
+  },
+  {
+    "title": "Review actionable deterministic recommendations",
+    "facts": {
+      "Mode": "deterministic",
+      "First finding": "Dynamic code execution",
+      "Location": "example.py:4",
+      "Recommendation": "Replace eval/exec with explicit parsing and an allowlist."
+    }
+  },
+  {
+    "title": "Inspect recorded real OSV metadata response",
+    "facts": {
+      "Package": "requests",
+      "Version": "2.19.1",
+      "Advisories returned": 10,
+      "Scope": "Metadata-only public query; no source uploaded"
+    }
+  }
+]
