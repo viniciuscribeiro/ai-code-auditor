@@ -1,8 +1,12 @@
 {
   "Testes Python": "20 aprovados",
   "Dependências Python": "0 vulnerabilidades conhecidas na auditoria registrada",
-  "Navegador": "Fluxo local inspecionado; detalhes em coordinator-review.md",
+  "Navegador": "Chromium real em CI: desktop 1280×900 e mobile 390×844; screenshots inspecionadas",
   "Dados": "Sintéticos / autorizados; limitações no README",
   "Hospedagem": "Apresentação estática; aplicação completa local",
-  "Custos contratados": "R$ 0"
+  "Custos contratados": "R$ 0",
+  "Testes E2E": "4 aprovados; cenários reais com backend Uvicorn e SQLite",
+  "CI verificado": "https://github.com/viniciuscribeiro/ai-code-auditor/actions/runs/49058057447",
+  "Commit validado": "4bffc8e41efd70a729631a4bc43f28a890e87c65",
+  "Capturas reais": "docs/screenshots/desktop.png e docs/screenshots/mobile.png"
 }
